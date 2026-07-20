@@ -11,7 +11,7 @@ namespace GestionDesempenoProgramadores
 
             int opcion = 0;
             bool hayRegistro = false;
-
+            // Proyecto para GitHub
             while (opcion != 6)
             {
                 opcion = MostrarMenu();
